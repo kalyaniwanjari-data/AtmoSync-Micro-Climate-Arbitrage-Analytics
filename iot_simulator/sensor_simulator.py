@@ -5,22 +5,55 @@ import json
 from datetime import datetime
 
 containers = {
-    "Container_A": "Tomatoes",
-    "Container_B": "Mangoes",
-    "Container_C": "Bananas"
+    "Container_A": {
+    "product": "Tomatoes",
+    "min_temp": 10,
+    "max_temp": 15,
+    "min_humidity": 85,
+    "max_humidity": 95,
+    "min_vibration": 0.1,
+    "max_vibration": 1.0
+
+    },
+    "Container_B": {
+        "product": "Mangoes",
+        "min_temp": 10,
+        "max_temp": 13,
+        "min_humidity": 85,
+        "max_humidity": 95,
+        "min_vibration": 0.1,
+        "max_vibration": 1.2
+    },
+    "Container_C": {
+        "product": "Bananas",
+        "min_temp": 13,
+        "max_temp": 15,
+        "min_humidity": 85,
+        "max_humidity": 95,
+        "min_vibration":0.1,
+        "max_vibration":1.5
+    }
 }
 
 
+
 def generate_sensor_data():
-    for container, product in containers.items():
+    for container, details in containers.items():
+        product = details["product"]
 
         sensor_data = {
             "container_id": container,
             "product": product,
             "timestamp": datetime.now().isoformat(),
-            "temperature": round(random.uniform(4, 15), 2),
-            "humidity": round(random.uniform(60, 95), 2),
-            "vibration": round(random.uniform(0.1, 2.0), 2)
+            "temperature": round(
+    random.uniform(details["min_temp"], details["max_temp"]), 2
+  ),
+            "humidity": round(
+    random.uniform(details["min_humidity"], details["max_humidity"]), 2
+),
+            "vibration": round(
+    random.uniform(details["min_vibration"], details["max_vibration"]), 2
+)
         }
 
         if sensor_data["temperature"] > 12:

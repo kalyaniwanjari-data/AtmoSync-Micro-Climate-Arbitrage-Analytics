@@ -55,3 +55,6 @@
 {"container_id": "Container_A", "product": "Tomatoes", "timestamp": "2026-12-30T22:16:28.654090", "temperature": 12.97, "humidity": 91.16, "vibration": 0.98, "risk_status": "High"}
 {"container_id": "Container_B", "product": "Mangoes", "timestamp": "2026-12-30T22:16:28.654821", "temperature": 10.82, "humidity": 94.14, "vibration": 0.99, "risk_status": "Medium"}
 {"container_id": "Container_C", "product": "Bananas", "timestamp": "2026-12-30T22:16:28.655372", "temperature": 14.1, "humidity": 87.2, "vibration": 1.21, "risk_status": "High"}
+{"container_id": "Container_A", "product": "Tomatoes", "timestamp": "2026-12-30T22:38:08.085427", "temperature": 10.15, "humidity": 89.5, "vibration": 0.9, "risk_status": "Medium"}
+{"container_id": "Container_B", "product": "Mangoes", "timestamp": "2026-12-30T22:38:08.086238", "temperature": 12.93, "humidity": 85.06, "vibration": 0.21, "risk_status": "Medium"}
+{"container_id": "Container_C", "product": "Bananas", "timestamp": "2026-12-30T22:38:08.086732", "temperature": 13.86, "humidity": 92.68, "vibration": 1.12, "risk_status": "Low"}

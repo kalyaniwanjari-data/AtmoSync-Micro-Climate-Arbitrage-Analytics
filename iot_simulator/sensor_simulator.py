@@ -56,10 +56,24 @@ def generate_sensor_data():
 )
         }
 
-        if sensor_data["temperature"] > 12:
+        temperature = sensor_data["temperature"]
+        humidity = sensor_data["humidity"]
+        vibration = sensor_data["vibration"]
+
+        if (
+            temperature > details["max_temp"]
+            or humidity > details["max_humidity"]
+            or vibration > details["max_vibration"]
+        ):
             risk_status = "High"
-        elif sensor_data["temperature"] > 8:
+
+        elif (
+            temperature >= details["max_temp"] - 1
+            or humidity >= details["max_humidity"] - 2
+            or vibration >= details["max_vibration"] - 0.2
+        ):
             risk_status = "Medium"
+
         else:
             risk_status = "Low"
 

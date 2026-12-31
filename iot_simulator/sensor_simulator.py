@@ -54,7 +54,15 @@ def generate_sensor_data():
             "vibration": round(
     random.uniform(details["min_vibration"], details["max_vibration"]), 2
 )
-        }
+        }        # Simulate occasional sensor anomalies
+        if random.random() < 0.10:
+            sensor_data["temperature"] += round(random.uniform(3, 6), 2)
+
+        if random.random() < 0.10:
+            sensor_data["humidity"] -= round(random.uniform(5, 10), 2)
+
+        if random.random() < 0.10:
+            sensor_data["vibration"] += round(random.uniform(1, 3), 2)
 
         temperature = sensor_data["temperature"]
         humidity = sensor_data["humidity"]
